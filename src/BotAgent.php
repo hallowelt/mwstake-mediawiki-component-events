@@ -42,7 +42,7 @@ class BotAgent implements UserIdentity {
 	 * @return bool
 	 */
 	public function isRegistered(): bool {
-		return true;
+		return false;
 	}
 
 	/**
